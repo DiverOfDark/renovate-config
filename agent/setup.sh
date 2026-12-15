@@ -6,7 +6,7 @@ set -eu
 
 GH_VERSION=2.105.0 # renovate: datasource=github-releases depName=cli/cli
 KUBECTL_VERSION=1.37.3 # renovate: datasource=github-releases depName=kubernetes/kubernetes
-CLAUDE_CODE_VERSION=2.1.332 # renovate: datasource=npm depName=@anthropic-ai/claude-code
+CLAUDE_CODE_VERSION=2.1.334 # renovate: datasource=npm depName=@anthropic-ai/claude-code
 RUST_VERSION=1.100.0 # renovate: datasource=docker depName=rust
 
 arch=$(dpkg --print-architecture)
